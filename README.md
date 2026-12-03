@@ -38,6 +38,10 @@ Create `/switch/css_nx/` on your SD card and lay it out like this:
   platform/             <- shared platform content (platform_*.vpk)
 ```
 
+**Nintendo Switch 2:** use `css_nx2.nro` instead of `css_nx.nro`, in the same folder with the
+same files, and start it from kaiHEN's Homebrew Menu (hold R while launching a game).
+It runs at 1080p in handheld mode and at the TV's resolution, up to 1800p, when docked.
+
 ### Notes
 
 This will not work in applet/album mode — use a game override (hold R on a title)
@@ -79,6 +83,10 @@ You need devkitA64 plus the following pacman packages:
 * `switch-ffmpeg`
 
 Run `make`
+
+For the Switch 2 (`css_nx2.nro`), build with `make SWITCH2=1`. It needs the ounce-devkit's libounce
+and libkaihen, and the Mesa 20 Switch 2 SDK (`mesa-20.1.0-rc3-switch2-horizon-sdk`, from the `mesa20`
+branch of [mesa-nx](https://github.com/NaGaa95/mesa-nx)) in `portlibs/switch2` or given with `SWITCH2_MESA=<path>`.
 
 ### Credits
 
